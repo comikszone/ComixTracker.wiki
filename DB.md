@@ -1,1 +1,1 @@
-DB Model.![DB Model](http://i.imgur.com/yyMsemm.jpg)
+DB Model.![DB Model](http://i.imgur.com/Z0e4Yp4.jpg)
